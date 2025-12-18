@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allan:wght@400;700&family=Audiowide&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="main">
+
+        <section class="allelem">
+            <header>
+                <div class="background">
+                    <div class="video-wrapper">
+                        <video autoplay muted loop>
+                            <source src="video/weather.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div>
+                        <div class="one">
+                            <span class="location"></span>
+                            <span class="date"></span>
+                            <span class="time"></span>
+                        </div>
+                        <div class="two">
+                            <div class="t">
+                                <h1 id="temp"></h1>
+                            </div>
+                            <div class="side">
+                                <h3 class="p"></h3>
+                                <h3 class="h"></h3>
+                                <h3 class="w"></h3>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </header>
+            <div class="todo elem" id="0">
+                <div class="video-wrapper">
+                    <video autoplay muted loop>
+                        <source src="video/1.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h2>TODO-LIST</h2>
+            </div>
+            <div class="daily elem" id="1">
+                 <div class="video-wrapper">
+                    <video autoplay muted loop>
+                        <source src="video/2.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h2 id="d1">DAILY-PLANNER</h2>
+            </div>
+            <div class="moti elem" id="2">
+                 <div class="video-wrapper">
+                    <video autoplay muted loop>
+                        <source src="video/3.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h2>MOTIVATION</h2>
+            </div>
+            <div class="pomo elem" id="3">
+                 <div class="video-wrapper">
+                    <video autoplay muted loop>
+                        <source src="video/4.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h2>POMO-DORO</h2>
+            </div>
+
+        </section>
+
+        <section class="fullelem todo-page" id="0">
+            <div class="head todo">
+                <h2>todo list</h2>
+                <button class="back" id="0">close</button>
+            </div>
+            <div class="todo-container">
+                <div class="addtask">
+                    <form>
+                        <input type="text" placeholder="Entr today Task">
+                        <textarea name="" id=""></textarea>
+                        <div class="mark">
+                            <input type="checkbox" id="c">
+                            <label for="check"> mark as important</label>
+                        </div>
+                        <button id="add">add</button>
+                    </form>
+                </div>
+                <div class="alltask">
+                    <div class="task"> </div>
+                </div>
+            </div>
+        </section>
+        <section class="fullelem daily-page" id="1">
+            <div class="head">
+                <h5>daily planer</h5>
+                <button class="back" id="1">close</button>
+                <button class="clear">close</button>
+            </div>
+            <div class="daily-plan">
+                <div class="daily-plan-time">
+                    <p>8:00</p>
+                    <input type="text" placeholder="......." id="">
+                </div>
+                <div class="daily-plan-time">
+                    <p>8:00</p>
+                    <input type="text" placeholder="......." id="">
+                </div>
+            </div>
+        </section>
+        <section class="fullelem moti-page" id="2">
+            <div class="head">
+                <h3>motivation</h3>
+                <button class="back" id="2">close</button>
+            </div>
+            <div class="moti-container">
+                <div class="moto">
+                    <h5 class="info"></h5>
+                </div>
+            </div>
+        </section>
+        <section class="fullelem pomo-page" id="3">
+            <div class="head">
+                <h1>pomoprod</h1>
+                <button class="back" id="3">close</button>
+            </div>
+            <div class="timer">
+                <h1 id="t">25:00</h1>
+
+                <div class="main-btn">
+                    <button class="btn1 s">start</button>
+                    <button class="btn1 p">pause</button>
+                    <button class="btn1 r">reset</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

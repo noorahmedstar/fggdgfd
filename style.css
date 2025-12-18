@@ -1,0 +1,684 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: var(--pri);
+}
+
+:root {
+  --pri: #f8f4e1;
+  --sec: #0a0a0a;
+  --thi: #feba17;
+  --for: #141414;
+}
+
+@font-face {
+  font-family: aeonik;
+  font-weight: 200;
+  src: url(._AeonikTRIAL-Light.otf);
+}
+@font-face {
+  font-family: aeonik;
+  font-weight: 500;
+  src: url(fonnts.com-Aeonik-Regular.ttf);
+}
+@font-face {
+  font-family: aeonik;
+  font-weight: 800;
+  src: url(fonnts.com-Aeonik-Regular.ttf);
+}
+body,
+html {
+  height: 100%;
+  width: 100%;
+  background-color: var(--sec);
+}
+
+body {
+  background-color: #181716;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+}
+
+nav {
+  width: 100%;
+  height: 60px;
+  position: fixed;
+  background-color: var(--for);
+}
+
+.allelem {
+  gap: 40px;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  padding-top: 80px;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+}
+
+header {
+  transition: all ease 0.3s;
+  display: flex;
+  justify-content: space-between;
+  height: 40%;
+  width: 100%;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.21), rgba(240, 249, 255, 0.168));
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  transform-origin: center center;
+  will-change: transform, filter;
+  position: relative;
+  border: none;
+}
+header .background {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  border-radius: 28px;
+  flex-direction: column;
+  position: relative;
+}
+header .background .video-wrapper {
+  height: 100%;
+  width: 100%;
+  background-color: #74512D;
+  position: absolute;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 28px;
+}
+header .background .video-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 28px;
+}
+header .background div {
+  display: flex;
+  z-index: 11;
+  height: 100%;
+  width: 100%;
+  border-radius: 28px;
+}
+header .background div .one {
+  width: 50%;
+  padding: 4px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px soild black;
+}
+header .background div .one span {
+  font-size: 2rem;
+}
+header .background div .one .time,
+header .background div .one .date {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+header .background div .two {
+  gap: 5px;
+  width: 50%;
+  height: 100%;
+  display: flex;
+}
+header .background div .two .t {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+header .background div .two .t #temp {
+  font-size: 6rem;
+  font-weight: 500;
+}
+header .background div .two .side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+header .background div .two .side h3 {
+  font-size: 20px;
+  text-transform: capitalize;
+  height: auto;
+}
+header .background .one {
+  width: 50%;
+  padding: 4px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+header .background .one span {
+  font-size: 2rem;
+}
+header .background .one .time,
+header .background .one .date {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+header .background .two {
+  gap: 30px;
+  width: 50%;
+  padding: 4px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .background .two .t {
+  padding: 10px;
+}
+header .background .two .t #temp {
+  font-size: 6rem;
+  font-weight: 500;
+}
+header .background .two .side h3 {
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+header:hover {
+  padding: 20px;
+}
+
+.elem:hover {
+  scale: 0.94;
+  box-shadow: 0px 0px 24px rgb(255, 250, 250);
+}
+
+.elem {
+  background-color: rgba(255, 255, 255, 0.534);
+  transition: all ease-in 0.3s;
+  border-radius: 20px;
+  font-size: 50px;
+  width: 280px;
+  height: 300px;
+  overflow: hidden;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: relative;
+  z-index: 0;
+  transition: all ease 0.3s;
+}
+.elem .video-wrapper {
+  height: 100%;
+  width: 100%;
+  background-color: #74512D;
+  position: absolute;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px;
+}
+.elem .video-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px;
+}
+.elem h2 {
+  z-index: 11;
+  margin-bottom: 10px;
+  font-size: 26px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  text-shadow: 0px 8px 20px black;
+}
+
+.elem:active {
+  scale: 0.9;
+}
+
+.fullelem {
+  width: 100%;
+  height: 100%;
+  background-color: var(--sec);
+  font-size: 50px;
+  display: none;
+  position: absolute;
+}
+
+.back {
+  width: 6rem;
+  height: 2.8rem;
+  border-radius: 20px;
+  background-color: red;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.todo-page {
+  width: 100%;
+  display: none;
+  flex-direction: column;
+}
+.todo-page .head.todo {
+  width: 100%;
+  height: 5rem;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 2rem;
+  font-weight: 800;
+  padding: 0px 10px;
+}
+.todo-page .todo-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+.todo-page .todo-container .addtask {
+  width: 30%;
+  height: 100%;
+  background-color: var(--for);
+  border-radius: 25px;
+}
+.todo-page .todo-container .addtask form {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  color: black;
+  gap: 10px;
+  overflow: hidden;
+}
+.todo-page .todo-container .addtask form input {
+  width: 100%;
+  height: 45px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  padding: 20px;
+  color: black;
+  font-size: 1.2rem;
+}
+.todo-page .todo-container .addtask form textarea {
+  width: 100%;
+  height: 70%;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  padding: 20px;
+  color: black;
+  font-size: 1.2rem;
+}
+.todo-page .todo-container .addtask form #add {
+  width: 100%;
+  height: 50px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background-color: red;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all ease 0.2s;
+}
+.todo-page .todo-container .addtask form #add:active {
+  scale: 0.9;
+}
+.todo-page .todo-container .addtask form .mark {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+}
+.todo-page .todo-container .addtask form .mark input {
+  height: 20px;
+  width: 20px;
+}
+.todo-page .todo-container .addtask form .mark label {
+  text-transform: capitalize;
+  font-size: 20px;
+}
+.todo-page .todo-container .alltask {
+  width: 70%;
+  height: 100%;
+  background-color: var(--for);
+  border-radius: 25px;
+  padding: 20px;
+  overflow: auto;
+}
+.todo-page .todo-container .alltask .task {
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  margin: 10px 0px;
+  border-radius: 20px;
+  padding: 20px;
+  color: black;
+  font-size: 1.2rem;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo-page .todo-container .alltask h5 {
+  color: black;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.todo-page .todo-container .alltask h5 span {
+  background-color: #feba17;
+}
+.todo-page .todo-container .alltask h5 span.true {
+  opacity: 1;
+}
+.todo-page .todo-container .alltask h5 span.false {
+  opacity: 0;
+}
+.todo-page .todo-container .alltask button {
+  padding: 10px 20px;
+  border-radius: 15px;
+  background-color: rgb(14, 244, 52);
+  text-transform: capitalize;
+  font-size: 1rem;
+  border: none;
+  color: white;
+  font-weight: 600;
+  transition: all ease 0.01;
+}
+
+.b:hover {
+  background-color: rgb(249, 47, 47) !important;
+  scale: 1.1;
+  cursor: pointer;
+  color: #feba17;
+}
+
+.daily-page {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+.daily-page .head {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 20px;
+  align-items: center;
+  position: relative;
+}
+.daily-page .head .clear {
+  padding: 10px 20px;
+  background-color: rgb(255, 0, 13);
+  position: absolute;
+  border-radius: 20px;
+  right: 40%;
+}
+.daily-page .head h5 {
+  text-transform: capitalize;
+  font-weight: 800;
+}
+.daily-page .daily-plan {
+  height: 100%;
+  width: 100%;
+  background-color: var(--for);
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  overflow: auto;
+}
+.daily-page .daily-plan .daily-plan-time {
+  height: 50px;
+  width: 30%;
+  display: flex;
+  position: relative;
+}
+.daily-page .daily-plan .daily-plan-time p {
+  font-size: 16px;
+  position: absolute;
+  color: red;
+  padding-left: 10px;
+  padding-top: 5px;
+}
+.daily-page .daily-plan .daily-plan-time input {
+  width: 100%;
+  height: 100%;
+  background: #f8f4e1;
+  color: black;
+  padding: 10px 100px;
+  font-size: 1.5rem;
+}
+
+.moti-page {
+  flex-direction: column;
+}
+.moti-page .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+  padding: 10px 20px;
+}
+.moti-page .head h3 {
+  font-size: 2rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.moti-page .moti-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.moti-page .moti-container .moto {
+  height: 300px;
+  width: 450px;
+  background-color: rgb(30, 28, 26);
+  border-radius: 25px;
+  padding: 20px;
+  overflow: auto;
+}
+.moti-page .moti-container .moto .info {
+  font-size: 2rem;
+}
+
+.pomo-page {
+  flex-direction: column;
+}
+.pomo-page .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+  padding: 10px 20px;
+}
+.pomo-page .head h1 {
+  font-size: 2rem;
+}
+.pomo-page .timer {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.pomo-page .timer h1 {
+  font-size: 140px;
+}
+.pomo-page .timer .main-btn {
+  gap: 20px;
+  display: flex;
+  align-items: center;
+}
+.pomo-page .timer .main-btn .btn1 {
+  padding: 16px 30px;
+  background-color: aquamarine;
+  color: #4e1f00;
+  border-radius: 25px;
+}
+
+@media (max-width: 768px) {
+  header {
+    transition: all ease 0.3s;
+    display: flex;
+    justify-content: center;
+    height: 50%;
+    width: 100%;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.21), rgba(240, 249, 255, 0.168));
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    transform-origin: center center;
+    will-change: transform, filter;
+    position: relative;
+    border: none;
+  }
+  header .background {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    position: relative;
+  }
+  header .background .video-wrapper {
+    height: 100%;
+    width: 100%;
+    background-color: #74512D;
+    position: absolute;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 28px;
+  }
+  header .background .video-wrapper video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 28px;
+  }
+  header .background div {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    z-index: 11;
+    height: 100%;
+    width: 100%;
+    border-radius: 28px;
+  }
+  header .background div .one {
+    width: 50%;
+    padding: 4px;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px soild black;
+  }
+  header .background div .one .location {
+    font-size: 4vh;
+  }
+  header .background div .one .time,
+  header .background div .one .date {
+    font-size: 3vh;
+    font-weight: 600;
+  }
+  header .background div .two {
+    gap: 5px;
+    width: 50%;
+    height: 50%;
+    display: flex;
+  }
+  header .background div .two .t {
+    display: flex;
+  }
+  header .background div .two .t #temp {
+    font-size: 6vh;
+    font-weight: 500;
+  }
+  header .background div .two .side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  header .background div .two .side h3 {
+    font-size: 10px;
+    text-transform: capitalize;
+    height: auto;
+  }
+  header .background .one {
+    width: 50%;
+    padding: 4px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  header .background .one span {
+    font-size: 2rem;
+  }
+  header .background .one .time,
+  header .background .one .date {
+    font-size: 3.5rem;
+    font-weight: 600;
+  }
+  header .background .two {
+    gap: 30px;
+    width: 50%;
+    padding: 4px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  header .background .two .t {
+    padding: 10px;
+  }
+  header .background .two .t #temp {
+    font-size: 6rem;
+    font-weight: 500;
+  }
+  header .background .two .side h3 {
+    font-size: 5vw;
+    text-transform: capitalize;
+  }
+}/*# sourceMappingURL=style.css.map */
